@@ -14,14 +14,14 @@ public class Menu {
 
 			System.out.println("*****************************************************");
 			System.out.println("                                                     ");
-			System.out.println("                 E-COMMERCE LIVROS                  ");
+			System.out.println("                 E-COMMERCE LIVROS                   ");
 			System.out.println("                                                     ");
 			System.out.println("*****************************************************");
 			System.out.println("                                                     ");
-			System.out.println("            1 - Cadastrar Produto                    ");
-			System.out.println("            2 - Listar Produtos                      ");
-			System.out.println("            3 - Atualizar Produto                    ");
-			System.out.println("            4 - Deletar Produto                      ");
+			System.out.println("            1 - Cadastrar Livro                      ");
+			System.out.println("            2 - Listar Livro                         ");
+			System.out.println("            3 - Atualizar Livro                      ");
+			System.out.println("            4 - Deletar Livro                        ");
 			System.out.println("            0 - Sair                                 ");
 			System.out.println("                                                     ");
 			System.out.println("*****************************************************");
@@ -42,19 +42,19 @@ public class Menu {
 			switch (opcao) {
 
 			case 1:
-				System.out.println("Cadastrar Produto\n\n");
+				System.out.println("Cadastrar Livro\n\n");
 				break;
 
 			case 2:
-				System.out.println("Listar Produtos\n\n");
+				System.out.println("Listar Livro\n\n");
 				break;
 
 			case 3:
-				System.out.println("Atualizar Produto\n\n");
+				System.out.println("Atualizar Livro\n\n");
 				break;
 
 			case 4:
-				System.out.println("Deletar Produto\n\n");
+				System.out.println("Deletar Livro\n\n");
 				break;
 
 			default:
